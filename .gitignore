@@ -1,0 +1,11 @@
+# Node
+node_modules/
+dist/
+# Python
+__pycache__/
+*.pyc
+# macOS
+.DS_Store
+# VSCode
+.vscode/
+# add other files/folders you don't want in git
